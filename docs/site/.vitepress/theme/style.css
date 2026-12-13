@@ -1,0 +1,11 @@
+.vp-doc details.entry { padding:16px 0; border-bottom:1px solid var(--vp-c-divider) }
+.entry summary { cursor:pointer; font-size:15px; font-weight:600 }
+.entry small { font-size:12px; font-weight:400; color:var(--vp-c-text-2) }
+.entry .permalink { font:12px var(--vp-font-family-mono); overflow-wrap:anywhere }
+.entry:target summary { color:var(--vp-c-brand-1) }
+.vp-doc h2[hidden], .entry[hidden] { display: none }
+.vp-doc mjx-container[display="true"] { overflow-x:auto; padding:6px 0 }
+.vp-doc details.entry { scroll-margin-top:100px }
+.lang-toggle { display:inline-flex; align-items:center; gap:4px; border:1px solid var(--vp-c-divider); margin-left:10px; padding:0 9px; height:24px; border-radius:99px; font:600 10px var(--vp-font-family-mono); color:var(--vp-c-text-3) }
+.lang-toggle .active { color:var(--vp-c-text-1) }
+.lang-toggle:hover { border-color:var(--vp-c-brand-1) }
